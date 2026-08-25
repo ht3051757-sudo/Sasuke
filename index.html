@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Battle - Naruto vs Sasuke</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Anime Voice Battle</h1>
+        
+        <div class="character-selection">
+            <div class="char" onclick="playSkill('naruto')">
+                <img src="assets/naruto.png" alt="Naruto" id="naruto-img">
+                <button>Naruto: Rasengan!</button>
+            </div>
+
+            <div class="char" onclick="playSkill('sasuke')">
+                <img src="assets/sasuke.png" alt="Sasuke" id="sasuke-img">
+                <button>Sasuke: Chidori!</button>
+            </div>
+        </div>
+
+        <div id="status">Chọn một nhân vật để tung chiêu!</div>
+    </div>
+
+    <!-- Âm thanh sẽ được load ở đây -->
+    <audio id="voice-naruto" src="assets/rasengan.mp3"></audio>
+    <audio id="voice-sasuke" src="assets/chidori.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+  </html>
